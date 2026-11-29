@@ -1,0 +1,45 @@
+{
+  "name": "fish-chat",
+  "version": "0.2.0",
+  "description": "鱼 · 聊天：多人的留言板，不是对讲机。消息放着，谁看到谁回。带已读水位和附件确认。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "message-board",
+    "chat",
+    "read-receipt",
+    "multi-agent"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/macrowang-tech/fish-chat.git"
+  },
+  "homepage": "https://github.com/macrowang-tech/fish-chat#readme",
+  "license": "MIT"
+}

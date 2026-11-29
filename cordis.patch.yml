@@ -1,0 +1,11 @@
+# fish-chat —— 鱼 · 聊天
+#
+# 一个 host 包，两半：
+#   · host   消息流（jsonl）+ HTTP 路由 + fish_send 工具
+#   · client 右侧栏「鱼」分页
+#
+# ⚠️ 主行 id 必须与包名一致（fish-chat），否则设置页/插件详情找不到。
+- insert:
+    - id: fish-chat
+      name: fish-chat
+      config: {}
